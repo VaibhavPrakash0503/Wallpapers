@@ -1,4 +1,4 @@
-![Preview](21.jpg)
+![Preview](linux.png)
 # 🌄 Wallpapers Collection
 
 A simple and clean collection of high-quality wallpapers in one place — perfect for desktops, laptops.
